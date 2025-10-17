@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 191 100% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 94%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 191 100% 55%;
+
+    --radius: 0.5rem;
+    
+    --header: 210 30% 16%;
+
+    /* Roadmap specific colors */
+    --roadmap-amber: 43 96% 66%;
+    --roadmap-amber-foreground: 25 95% 20%;
+    --roadmap-blue: 210 100% 76%;
+    --roadmap-blue-foreground: 217 91% 20%;
+    --roadmap-green: 142 76% 66%;
+    --roadmap-green-foreground: 142 76% 20%;
+    --roadmap-purple: 271 81% 76%;
+    --roadmap-purple-foreground: 271 81% 20%;
+    --roadmap-red: 0 84% 70%;
+    --roadmap-red-foreground: 0 84% 25%;
+    --roadmap-pink: 330 81% 76%;
+    --roadmap-pink-foreground: 330 81% 25%;
+    --roadmap-orange: 25 95% 66%;
+    --roadmap-orange-foreground: 25 95% 20%;
+    --roadmap-teal: 173 80% 60%;
+    --roadmap-teal-foreground: 173 80% 20%;
+    --roadmap-indigo: 243 75% 70%;
+    --roadmap-indigo-foreground: 243 75% 25%;
+    --roadmap-cyan: 188 94% 66%;
+    --roadmap-cyan-foreground: 188 94% 20%;
+    
+    --timeline-header: 210 17% 98%;
+    --timeline-grid: 0 0% 80%;
+    --swimlane-border: 0 0% 75%;
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 191 100% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 191 100% 55%;
+    
+    --header: 210 30% 16%;
+
+    /* Roadmap specific colors - dark mode */
+    --roadmap-amber: 43 96% 56%;
+    --roadmap-amber-foreground: 0 0% 100%;
+    --roadmap-blue: 191 100% 55%;
+    --roadmap-blue-foreground: 0 0% 100%;
+    --roadmap-green: 142 76% 56%;
+    --roadmap-green-foreground: 0 0% 100%;
+    --roadmap-purple: 271 81% 66%;
+    --roadmap-purple-foreground: 0 0% 100%;
+    --roadmap-red: 0 84% 60%;
+    --roadmap-red-foreground: 0 0% 100%;
+    --roadmap-pink: 330 81% 66%;
+    --roadmap-pink-foreground: 0 0% 100%;
+    --roadmap-orange: 36 100% 50%;
+    --roadmap-orange-foreground: 0 0% 100%;
+    --roadmap-teal: 173 80% 50%;
+    --roadmap-teal-foreground: 0 0% 100%;
+    --roadmap-indigo: 243 75% 60%;
+    --roadmap-indigo-foreground: 0 0% 100%;
+    --roadmap-cyan: 191 100% 55%;
+    --roadmap-cyan-foreground: 0 0% 100%;
+    
+    --timeline-header: 0 0% 6%;
+    --timeline-grid: 0 0% 25%;
+    --swimlane-border: 0 0% 30%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
